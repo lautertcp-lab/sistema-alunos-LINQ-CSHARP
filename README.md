@@ -1,11 +1,16 @@
-//Sistema de Alunos LINQ
-Sistema de console C#
-//Funcionalidades
+# Sistema de Alunos e Cursos com LINQ
 
--Listar todos os alunos com seus cursos (LEFT JOIN + GROUPJOIN)
--Listar alunos sem curso
--Buscar aluno por nome (CONTAINS + ToLower)
--Estatísticas: total, média de idade e aluno mais velho (COUNT + AVEREGE + OrderByDescending)
--Cadastrar novo aluno com nome, idade, email e curso opcional (Max + Add)
+Sistema de console em C# para gerenciar alunos e cursos, feito para praticar LINQ.
 
-##Como rodar dotnet run
+## Funcionalidades
+
+- Listar todos os alunos com seus cursos (Left Join com `GroupJoin` e `DefaultIfEmpty`)
+- Listar alunos sem curso (`Where` + `Any`)
+- Buscar aluno por nome (`Contains` + `ToLower`)
+- Estatísticas: total, média de idade e aluno mais velho (`Count`, `Average`, `OrderByDescending`)
+- Cadastrar novo aluno com nome, idade, email e curso opcional (`Max` + `Add`)
+
+## Como rodar
+
+```bash
+dotnet run
